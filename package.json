@@ -1,0 +1,10 @@
+{
+  "name": "qusdc-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "sideEffects": false,
+  "dependencies": {
+    "ethers": "^6.0.0"
+  }
+}
